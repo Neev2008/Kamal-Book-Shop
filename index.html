@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Kamal Book Shop — Catalogue</title>
+  <meta name="description" content="Quality Pre-Owned Books at Affordable Prices — Kamal Book Shop, Mumbai" />
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <h1>Kamal Book Shop</h1>
+        <p class="tagline">Quality Pre-Owned Books at Affordable Prices</p>
+      </div>
+      <nav class="nav">
+        <button id="search-toggle" class="icon-btn" aria-label="Search">
+          🔍
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h2>Carefully selected pre-owned books — inspected for quality</h2>
+          <p>Affordable, sustainable, and lovingly curated for readers in Mumbai.</p>
+        </div>
+        <div class="search-wrap">
+          <input id="search" type="search" placeholder="Search by title, author or category" aria-label="Search books">
+        </div>
+      </div>
+    </section>
+
+    <section class="featured container" aria-label="Featured books">
+      <h3>Featured Picks</h3>
+      <div id="featured-list" class="cards-grid"></div>
+    </section>
+
+    <section class="categories container">
+      <h3>Browse by Category</h3>
+      <div id="category-list" class="category-list"></div>
+    </section>
+
+    <section class="catalogue container">
+      <h3>All Books</h3>
+      <div id="filters" class="filters">
+        <select id="category-filter">
+          <option value="all">All Categories</option>
+        </select>
+        <label class="availability-filter"><input type="checkbox" id="in-stock-only"> In stock only</label>
+      </div>
+      <div id="books" class="cards-grid" aria-live="polite"></div>
+    </section>
+
+    <section class="about container">
+      <h3>About Us</h3>
+      <p>We are a long-running independent bookstore in Mumbai specializing in carefully selected pre-owned books. Each book is inspected to ensure clean pages and accurate descriptions — offering excellent value while maintaining high quality standards.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Kamal Book Shop</strong>
+        <p>Independent bookstore — Mumbai</p>
+      </div>
+      <div>
+        <p>Contact: <a id="whatsapp-link-footer" href="#">WhatsApp</a></p>
+        <p>Instagram / Local pickup details</p>
+      </div>
+    </div>
+  </footer>
+
+  <div id="image-modal" class="modal" aria-hidden="true">
+    <div class="modal-inner">
+      <button id="modal-close" class="modal-close">✕</button>
+      <img id="modal-image" src="" alt="">
+      <p id="modal-caption"></p>
+    </div>
+  </div>
+
+  <script src="js/app.js" defer></script>
+</body>
+</html>

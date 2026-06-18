@@ -1,0 +1,62 @@
+[
+  {
+    "id": "1",
+    "title": "Sapiens: A Brief History of Humankind",
+    "author": "Yuval Noah Harari",
+    "category": "History",
+    "description": "Placeholder description for Sapiens. Clean copy, no markings.",
+    "condition_rating": 5,
+    "condition_text": "Like New",
+    "availability": "In Stock",
+    "image": "sapiens.jpeg",
+    "featured": true
+  },
+  {
+    "id": "2",
+    "title": "Papillon",
+    "author": "Henri Charrière",
+    "category": "Biography / Memoir",
+    "description": "Placeholder description for Papillon. Minimal wear.",
+    "condition_rating": 4,
+    "condition_text": "Excellent",
+    "availability": "In Stock",
+    "image": "papillon.jpeg",
+    "featured": true
+  },
+  {
+    "id": "3",
+    "title": "The Warren Buffett Way (Third Edition)",
+    "author": "Robert G. Hagstrom",
+    "category": "Business",
+    "description": "Placeholder description for The Warren Buffett Way.",
+    "condition_rating": 4,
+    "condition_text": "Excellent",
+    "availability": "In Stock",
+    "image": "thewarrenbuffettway.jpeg",
+    "featured": false
+  },
+  {
+    "id": "4",
+    "title": "The Midnight Library",
+    "author": "Matt Haig",
+    "category": "Fiction",
+    "description": "Placeholder description for The Midnight Library.",
+    "condition_rating": 3,
+    "condition_text": "Good",
+    "availability": "In Stock",
+    "image": "themidnightlibrary.jpeg",
+    "featured": false
+  },
+  {
+    "id": "5",
+    "title": "Do Epic Shit",
+    "author": "Ankur Warikoo",
+    "category": "Self Help",
+    "description": "Placeholder description for Do Epic Shit.",
+    "condition_rating": 5,
+    "condition_text": "Like New",
+    "availability": "Out of Stock",
+    "image": "doepicshit.jpeg",
+    "featured": false
+  }
+]
